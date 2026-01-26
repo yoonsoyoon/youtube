@@ -1,5 +1,9 @@
-.header_logo{
-    border-bottom: 1px solid #555;
+.header__logo{
+    border-bottom: 1px solid #222;
+
+    @media (max-width:800px){
+        border-bottom: 0;
+    }
 
     a{
         display: flex;
@@ -24,7 +28,7 @@
     }
 }
 
-.header_menu{
+.header__menu{
 
     padding: 10px 0;
 
@@ -32,14 +36,14 @@
 
         border-bottom: 1px solid var(--black200);
 
+
         li{
             margin-bottom: 5px;
-
             a{
                 font-size: 1rem;
                 display: block;
                 padding: 0.9rem 2rem 0.9rem 3.125rem;
-                margin: 0 0.625rem;
+                margin:0 0.625rem;
                 border-radius: 40px;
                 position: relative;
                 line-height: 1;
@@ -50,8 +54,8 @@
                     height: 1.25rem;
                     position: absolute;
                     left: 1.25rem;
-                    top: 0.75rem;
-                }  
+                    top:0.75rem;
+                }
 
                 &:hover{
                     background-color: var(--black100);
@@ -69,9 +73,7 @@
         padding: 1.25rem;
 
         li{
-
             display: inline-block;
-
             a{
                 display: inline-block;
                 padding: 5px 15px;
@@ -82,19 +84,20 @@
                 transition: all 0.3s;
 
                 &:hover{
-                background-color: var(--black200);
-                color: var(--white);
+                    background-color: var(--black100);
+                    color: var(--white);                    
                 }
             }
-            &.active a{
-                background-color: var(--black200);
+
+            &.active a {
+                background-color: var(--black100);
                 color: var(--white);
             }
         }
     }
 }
 
-.header_sns{
+.header__sns{
     position: fixed;
     bottom: 0;
     left: 0;
@@ -105,6 +108,10 @@
     background-color: var(--black);
     backdrop-filter: blur(10px);
 
+    @media (max-width: 800px){
+        display: none;
+    }
+
     li{
         display: inline-block;
 
@@ -113,12 +120,12 @@
             display: inline-block;
         }
     }
+
 }
 
 @keyframes ani{
-    
     0%{
-        transform: rotate(0) scale(1);
+        transform: roate(0) sacle(1);
         border-radius: 0;
     }
 
@@ -131,5 +138,4 @@
         transform: rotate(0) scale(1);
         border: 0;
     }
-
 }

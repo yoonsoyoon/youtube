@@ -8,7 +8,7 @@ const Menu = () => {
     console.log(location);
 
   return (
-    <nav className='header_menu'>
+    <nav className='header__menu'>
         <ul className='menu'>
             {
                 headerMenus.map((menu, key)=>(

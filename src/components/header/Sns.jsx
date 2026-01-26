@@ -6,7 +6,7 @@ const Sns = () => {
   const location = useLocation();
   console.log(location);
   return (
-    <div className='header_sns'>
+    <div className='header__sns'>
         <ul>
             {
                 snsLink.map((sns, key)=>(
