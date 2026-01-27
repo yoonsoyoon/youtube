@@ -11,11 +11,11 @@
 
     .music{
 
-        margin-right: 20px;
+        // margin-right: 20px;
 
         .music__img{
-            width: 150px;
-            height: 150px;
+            // width: 150px;
+            // height: 150px;
             border-radius: 50%;
             overflow: hidden;
             margin-bottom: 10px;
@@ -31,23 +31,45 @@
 }
 
 @media (max-width: 1200px){
+    #musicPage{
     .music__inner{
         justify-content: center;
-    }
+    
+        .music{
 
-    .music{
-        .music__img{
-            width: 100px;
-            height: 130px;
-            margin: 10px auto;
+            margin-right: 0;
+
+            .music__img{
+                width: 130px;
+                height: 130px;
+                margin: 10px auto;
+            }
         }
-        .music__info{}
+    }
     }
 }  
 
 @media (max-width: 800px){
+    #musicPage{
+        .music__inner{
+            margin-top: 70px;
+        }
+    }
+}
+
+#musicPage{
     .music__inner{
-        margin-top: 70px;
+        .music{
+            margin-right: 20px;
+        }
+        .music__img{
+            width: 150px;
+            height: 150px;
+        }
+        .music__info{
+            width: 150px;
+            padding-bottom: 40px;
+        }
     }
 }
 
